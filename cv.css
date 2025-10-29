@@ -1,0 +1,26 @@
+.p_ligne {
+    background:#224765;
+    color: white;
+
+}
+
+img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    border: 3px solid #ffffff;
+    object-fit: cover;
+    position: relative;
+
+}
+h3{
+    text-align: center;
+}
+hr{
+    width: 400px;
+    font-size:400;
+}
+
+li{
+    font-size: 25px;
+}
